@@ -92,14 +92,14 @@ const About = () => {
             Path
           </p>
           <h2 className="section__heading" style={{ color: "var(--white)" }}>
-            Learning Journey
+            Inceptor Institute of Technology
           </h2>
 
           <div className="timeline">
             <div className="timeline__item">
               <span className="timeline__date">January 2026 — April 2026</span>
               <h3 className="timeline__title">
-                MERN Stack Development — Inceptor Institute of Technology
+                MERN Stack Development 
               </h3>
               <p className="timeline__desc">
                 Engaged in rigorous, project-centered learning where I
